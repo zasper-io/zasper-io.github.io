@@ -4,6 +4,28 @@
 # `upgrading`, `highlights` and `changes` are lists of Markdown. `shot` is for a release worth showing
 # and is left out otherwise.
 
+- version: "2.3.1"
+  date: 2026-12-04
+  summary: >-
+    Fixes Zasper opened on a large folder, such as a home folder, where watching it for changes used up
+    every file the server could open. Symbolic links to folders now open as folders.
+  upgrading_from: "2.3.0"
+  upgrading:
+    - "Links are followed wherever they point, as in JupyterLab: saving through a link to a file outside the project, once refused, now writes to it. Deleting or renaming a link acts on the link alone."
+    - "On a large project, some changes show only after a refresh: hidden folders are not watched, nor the deepest folders of a project too large to watch whole."
+  highlights:
+    - "**Large folders work:** no more `too many open files` or folders that could not be read."
+    - "**Symlinked folders open as folders**, and the tooltip says where a link points."
+  changes:
+    fixed:
+      - Zasper opened on a large folder no longer runs out of open files, which broke reading folders, saving and starting kernels.
+      - A symbolic link to a folder is listed and opened as a folder.
+      - A file open through a link is told when the file changes on disk.
+      - An agent's edit to a linked file keeps the link.
+      - File search no longer offers a link to a folder as a file.
+      - A long kernel name ends in an ellipsis instead of wrapping out of the pill.
+      - "Security updates for DOMPurify and React Router."
+
 - version: "2.3.0"
   date: 2026-11-26
   summary: >-
