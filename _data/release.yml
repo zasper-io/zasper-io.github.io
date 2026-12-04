@@ -3,10 +3,10 @@
 # right on the day they were written and wrong after that.
 #
 # Measured on the published archives: `ls -l` over what the release uploaded.
-version: "2.3.0"
-date: 2026-11-26
+version: "2.3.1"
+date: 2026-12-04
 # The landing page's "Latest release" row: "<version>, with <headline>".
-headline: OpenCode, sign-in from the agent panel and a one-line install
+headline: fixes for large folders and symlinked folders
 # The install script, zasper/scripts/install.sh served from this site's root. Linux and macOS only.
 # The landing page's hero offers it on Linux: it works on every distribution, and the snap's strict
 # confinement limits what it can reach on the host.
@@ -23,7 +23,7 @@ platforms:
         size: 10.0 MB
       - arch: Intel
         slug: darwin-amd64
-        size: 10.6 MB
+        size: 10.7 MB
   - os: Linux
     note: "Static: runs on any distribution."
     files:
@@ -35,7 +35,7 @@ platforms:
         size: 9.8 MB
       - arch: i386
         slug: linux-386
-        size: 10.1 MB
+        size: 10.2 MB
   - os: Windows
     note: The built-in terminal needs WSL.
     files:
